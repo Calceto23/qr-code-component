@@ -24,7 +24,3 @@ Solución al reto [QR Code Component](https://www.frontendmentor.io/challenges/q
 
 - Frontend Mentor: [@Calceto23](https://www.frontendmentor.io/profile/Calceto23)
 - GitHub: [@Calceto23](https://github.com/Calceto23)
-
-# proyectos-aprendizaje
-
-Espacio para guardar mis primeros proyectos de práctica.
